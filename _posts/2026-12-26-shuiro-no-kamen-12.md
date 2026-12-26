@@ -7,7 +7,7 @@ tags: [anime]
 image:
   path: /assets/img/posts/shuiro-no-kamen-12.jpg
 episode_player:
-  video_url: "https://github.com/MagNatsu/subabot-web/releases/download/shuiro-no-kamen-12-1080p.Subabot.Shuiro.no.Kamen.12.1080p.7CB87EBA.mkv"
+  video_url: "https://github.com/MagNatsu/subabot-web/releases/download/shuiro-no-kamen-12-1080p/Subabot.Shuiro.no.Kamen.12.1080p.7CB87EBA.mkv"
   fonts:
     - /assets/episode-fonts/shuiro-no-kamen-12/arial.ttf
     - /assets/episode-fonts/shuiro-no-kamen-12/arialbd.ttf
